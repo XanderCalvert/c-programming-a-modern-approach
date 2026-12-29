@@ -1,0 +1,12 @@
+# Compiled programs as executable files
+*.exe
+# Object files created by GCC before linking
+*.o
+# Object files created by Microsoft's compiler
+*.obj
+# Executable files for Linux
+*.out
+# Debugging files from Microsoft's toolchain
+*.pdb
+# Normally stores completed artifacts
+build/

@@ -19,16 +19,21 @@ The repository is organised by chapter, with exercises and programming projects 
 
 ```text
 chapter-02/
+├── section-2.1/
+│   └── hello.c
 ├── exercises/
 │   └── exercise-01/
-│       └── main.c
+│       ├── README.md
+│       ├── main.c
+│       └── notes.md
 ├── projects/
 │   └── project-01/
+│       ├── README.md
 │       └── main.c
 └── notes.md
 ```
 
-Each exercise or project has its own directory to allow for standalone compilation and programs containing multiple source files.
+Section folders hold programs typed while reading the chapter. Each exercise or project has its own directory so it can be compiled on its own. The `README.md` in those folders is an original study brief for this repository. Answers and programs are written by hand in `notes.md` and `main.c`.
 
 ## Development Environment
 
@@ -69,4 +74,4 @@ Earlier solutions may not represent best practice or reflect my understanding at
 - **Author:** K. N. King
 - **ISBN:** 978-0-393-97950-3
 
-This repository contains my own solutions and learning notes. It is not affiliated with the author or publisher and is not intended to replace the textbook.:
+This repository contains my own solutions and learning notes. Practice briefs are paraphrased for personal study. It is not affiliated with the author or publisher and is not intended to replace the textbook.

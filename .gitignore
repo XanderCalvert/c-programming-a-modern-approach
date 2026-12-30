@@ -6,6 +6,11 @@
 *.obj
 # Executable files for Linux
 *.out
+# Local binaries compiled without an extension, such as ./main
+chapter-*/exercises/*/main
+chapter-*/projects/*/main
+chapter-*/exercises/*/program
+a.out
 # Debugging files from Microsoft's toolchain
 *.pdb
 # Normally stores completed artifacts

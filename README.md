@@ -15,7 +15,7 @@ As a professional web developer, I primarily work with PHP, JavaScript and highe
 
 ## Repository Structure
 
-The repository is organised by chapter, with exercises and programming projects stored separately.
+The repository is organised by chapter, with exercises and programming projects stored separately. Each chapter uses the same layout:
 
 ```text
 chapter-02/
